@@ -411,7 +411,7 @@ body {
 
 .sidebar nav ul {
   margin: 0;
-  padding: 0;
+  padding: 0 1rem;
 }
 
 .sidebar nav li {
@@ -617,6 +617,20 @@ body {
   background: #333;
   position: absolute;
   top: 2rem;
+}
+
+.btn-secondary {
+  background: none;
+  border: 1px solid #000;
+  color: #000;
+  display: inline-block;
+  font-size: .8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: .5rem 1.5rem;
+  position: relative;
+  text-decoration: none;
+  text-transform: uppercase;
 }
 
 .cta {
