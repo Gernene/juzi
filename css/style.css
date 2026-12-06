@@ -39,6 +39,22 @@
   padding: 1rem;
 }
 
+.retailers-list {
+  display: grid;
+  padding: 1rem;
+  row-gap: 2rem;
+}
+
+.retailers-list > div {
+  align-content: flex-start;
+  display: grid;
+  justify-items: center;
+}
+
+.retailers-list > div > ul {
+  margin: 0;
+}
+
 .series-list > a {
   margin: 0 2rem 1rem 0;
 }
@@ -411,7 +427,7 @@ body {
 
 .sidebar nav ul {
   margin: 0;
-  padding: 0;
+  padding: 0 1rem;
 }
 
 .sidebar nav li {
@@ -619,6 +635,20 @@ body {
   top: 2rem;
 }
 
+.btn-secondary {
+  background: none;
+  border: 1px solid #000;
+  color: #000;
+  display: inline-block;
+  font-size: .8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: .5rem 1.5rem;
+  position: relative;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
 .cta {
   background: none;
   border: 1px solid #000;
@@ -809,6 +839,18 @@ body {
 }
 
 @media (min-width: 768px) {
+
+  .retailers-list {
+    column-gap: 2rem;
+    display: flex;
+    justify-content: center;
+    overflow: auto;
+    padding: 1rem;
+  }
+
+  .retailers-list > div {
+    row-gap: 2rem;
+  }
 
  .lyrics {
   align-content: center;
