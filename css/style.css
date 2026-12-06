@@ -39,6 +39,22 @@
   padding: 1rem;
 }
 
+.retailers-list {
+  display: grid;
+  padding: 1rem;
+  row-gap: 2rem;
+}
+
+.retailers-list > div {
+  align-content: flex-start;
+  display: grid;
+  justify-items: center;
+}
+
+.retailers-list > div > ul {
+  margin: 0;
+}
+
 .series-list > a {
   margin: 0 2rem 1rem 0;
 }
@@ -823,6 +839,18 @@ body {
 }
 
 @media (min-width: 768px) {
+
+  .retailers-list {
+    column-gap: 2rem;
+    display: flex;
+    justify-content: center;
+    overflow: auto;
+    padding: 1rem;
+  }
+
+  .retailers-list > div {
+    row-gap: 2rem;
+  }
 
  .lyrics {
   align-content: center;
